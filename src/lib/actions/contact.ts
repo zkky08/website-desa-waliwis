@@ -41,7 +41,7 @@ export async function sendContactMessage(
 
   try {
     const { error } = await resend.emails.send({
-      from: "Website Desa Waliwis <onboarding@resend.dev>",
+      from: "Website Desa Waliwis <kontak@desawaliwis.id>",
       to: [officeEmail],
       replyTo: email,
       subject: subjek,
