@@ -11,9 +11,10 @@ const BUCKET = "public-images";
 export async function uploadImageIfProvided(
   formData: FormData,
   folder: string,
-  existingUrl?: string | null
+  existingUrl?: string | null,
+  fieldName: string = "gambar"
 ): Promise<string | null> {
-  const file = formData.get("gambar");
+  const file = formData.get(fieldName);
   if (!(file instanceof File) || file.size === 0) {
     return existingUrl ?? null;
   }

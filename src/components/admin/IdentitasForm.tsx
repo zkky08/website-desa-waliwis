@@ -23,6 +23,19 @@ export default function IdentitasForm({ initial }: { initial: Identitas }) {
         </p>
       </Field>
 
+      <Field label="Foto Latar Beranda (Hero)" htmlFor="heroGambar">
+        <ImageUploadField
+          name="heroGambar"
+          currentUrl={initial.heroImageUrl}
+          gradientFallback="from-primary-800 to-primary-950"
+        />
+        <p className="mt-2 text-xs text-neutral-400">
+          Tampil sebagai latar belakang bagian paling atas beranda, di belakang tulisan
+          &quot;Selamat Datang&quot;. Pakai foto lanskap/lebar dengan komposisi sederhana —
+          teks akan ditumpuk gradasi gelap di atasnya. Kosongkan untuk pakai gradasi hijau polos.
+        </p>
+      </Field>
+
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         <Field label="Nama Desa" htmlFor="nama">
           <TextInput id="nama" name="nama" defaultValue={initial.nama} required />

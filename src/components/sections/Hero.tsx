@@ -10,6 +10,17 @@ import type { Identitas } from "@/lib/db/profil";
 export default function Hero({ identitas }: { identitas: Identitas }) {
   return (
     <section className="relative overflow-hidden bg-primary-950">
+      {identitas.heroImageUrl && (
+        <>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={identitas.heroImageUrl}
+            alt=""
+            className="absolute inset-0 h-full w-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-primary-950/85 via-primary-950/75 to-primary-950" />
+        </>
+      )}
       <div className="pointer-events-none absolute inset-0 bg-grain opacity-30" />
       <motion.div
         aria-hidden

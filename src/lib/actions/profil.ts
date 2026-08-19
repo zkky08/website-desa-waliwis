@@ -47,9 +47,15 @@ export async function saveIdentitas(_prevState: ActionState, formData: FormData)
 
   const existing = await getIdentitas();
   const logoUrl = await uploadImageIfProvided(formData, "logo", existing?.logoUrl ?? null);
+  const heroImageUrl = await uploadImageIfProvided(
+    formData,
+    "hero",
+    existing?.heroImageUrl ?? null,
+    "heroGambar"
+  );
 
   try {
-    await updateSetting("identitas", { ...parsed.data, logoUrl });
+    await updateSetting("identitas", { ...parsed.data, logoUrl, heroImageUrl });
   } catch {
     return { error: "Gagal menyimpan data." };
   }

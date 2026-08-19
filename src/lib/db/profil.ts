@@ -7,6 +7,7 @@ export type Identitas = {
   kabupaten: string;
   provinsi: string;
   logoUrl: string | null;
+  heroImageUrl: string | null;
   tahunProfil: number;
   luasWilayahHa: number;
   jumlahPenduduk: number;
@@ -28,6 +29,7 @@ export const DEFAULT_IDENTITAS: Identitas = {
   kabupaten: "",
   provinsi: "",
   logoUrl: null,
+  heroImageUrl: null,
   tahunProfil: new Date().getFullYear(),
   luasWilayahHa: 0,
   jumlahPenduduk: 0,
