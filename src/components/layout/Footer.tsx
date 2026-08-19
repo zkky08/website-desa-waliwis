@@ -90,7 +90,7 @@ export default function Footer({ kontak, logoUrl }: { kontak: Kontak; logoUrl?: 
         <Container className="flex flex-col items-center justify-between gap-3 py-6 text-xs text-primary-300/70 sm:flex-row">
           <p>© {year} Pemerintah Desa Waliwis. Seluruh hak cipta dilindungi.</p>
           <div className="flex items-center gap-5">
-            <p>Dibangun untuk Program Kerja KKM</p>
+            <p>Dibangun untuk Program Kerja KKM 98 Universitas Bina Bangsa 2026</p>
             <Link
               href="/admin/login"
               className="flex items-center gap-1.5 text-primary-300/70 transition-colors hover:text-white"
