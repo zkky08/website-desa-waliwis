@@ -1,6 +1,5 @@
 import Hero from "@/components/sections/Hero";
 import QuickStats from "@/components/sections/QuickStats";
-import TentangDesa from "@/components/sections/TentangDesa";
 import AgendaPreview from "@/components/sections/AgendaPreview";
 import PotensiPreview from "@/components/sections/PotensiPreview";
 import BeritaPreview from "@/components/sections/BeritaPreview";
@@ -16,11 +15,10 @@ export default async function Home() {
     <>
       <Hero identitas={identitas} />
       <QuickStats />
-      <TentangDesa />
-      <AgendaPreview />
-      <PotensiPreview />
       <BeritaPreview />
       <GaleriPreview />
+      <AgendaPreview />
+      <PotensiPreview />
       <CTABanner />
     </>
   );
