@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { Menu, X, ShieldCheck } from "lucide-react";
 import clsx from "clsx";
 import { navLinks, desktopNavGroups } from "@/lib/nav";
 import Container from "../ui/Container";
@@ -100,6 +100,15 @@ export default function Navbar({ berita, logoUrl }: { berita: Berita[]; logoUrl?
 
           <div className="flex items-center gap-2">
             <SearchPalette berita={berita} />
+
+            <Link
+              href="/admin/login"
+              aria-label="Login Admin"
+              title="Login Admin"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full text-neutral-400 transition-colors hover:bg-primary-50 hover:text-primary-700"
+            >
+              <ShieldCheck className="h-4.5 w-4.5" />
+            </Link>
 
             <Link
               href="/kontak"

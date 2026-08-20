@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MapPin, Phone, Mail, Clock, ShieldCheck } from "lucide-react";
+import { MapPin, Phone, Mail, Clock } from "lucide-react";
 import Container from "../ui/Container";
 import SiteLogo from "../ui/SiteLogo";
 import { navLinks } from "@/lib/nav";
@@ -88,16 +88,7 @@ export default function Footer({ kontak, logoUrl }: { kontak: Kontak; logoUrl?: 
 
       <div className="border-t border-white/10">
         <Container className="flex flex-col items-center justify-between gap-3 py-6 text-xs text-primary-300/70 sm:flex-row">
-          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 sm:justify-start">
-            <p>© {year} Pemerintah Desa Waliwis. Seluruh hak cipta dilindungi.</p>
-            <Link
-              href="/admin/login"
-              className="flex items-center gap-1.5 text-primary-300/70 transition-colors hover:text-white"
-            >
-              <ShieldCheck className="h-3.5 w-3.5" />
-              Login Admin
-            </Link>
-          </div>
+          <p>© {year} Pemerintah Desa Waliwis. Seluruh hak cipta dilindungi.</p>
           <p>Dibangun untuk Program Kerja KKM 98 Universitas Bina Bangsa 2026</p>
         </Container>
       </div>
