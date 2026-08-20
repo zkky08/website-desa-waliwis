@@ -103,9 +103,17 @@ export default function Navbar({ berita, logoUrl }: { berita: Berita[]; logoUrl?
 
             <Link
               href="/admin/login"
+              className="hidden items-center gap-1.5 rounded-full border border-primary-200 px-4 py-2 text-sm font-semibold text-primary-700 transition-colors hover:bg-primary-50 sm:inline-flex"
+            >
+              <ShieldCheck className="h-4 w-4" />
+              Admin
+            </Link>
+
+            <Link
+              href="/admin/login"
               aria-label="Login Admin"
               title="Login Admin"
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full text-neutral-400 transition-colors hover:bg-primary-50 hover:text-primary-700"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full text-neutral-400 transition-colors hover:bg-primary-50 hover:text-primary-700 sm:hidden"
             >
               <ShieldCheck className="h-4.5 w-4.5" />
             </Link>
