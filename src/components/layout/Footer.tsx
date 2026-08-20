@@ -88,9 +88,8 @@ export default function Footer({ kontak, logoUrl }: { kontak: Kontak; logoUrl?: 
 
       <div className="border-t border-white/10">
         <Container className="flex flex-col items-center justify-between gap-3 py-6 text-xs text-primary-300/70 sm:flex-row">
-          <p>© {year} Pemerintah Desa Waliwis. Seluruh hak cipta dilindungi.</p>
-          <div className="flex items-center gap-5">
-            <p>Dibangun untuk Program Kerja KKM 98 Universitas Bina Bangsa 2026</p>
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 sm:justify-start">
+            <p>© {year} Pemerintah Desa Waliwis. Seluruh hak cipta dilindungi.</p>
             <Link
               href="/admin/login"
               className="flex items-center gap-1.5 text-primary-300/70 transition-colors hover:text-white"
@@ -99,6 +98,7 @@ export default function Footer({ kontak, logoUrl }: { kontak: Kontak; logoUrl?: 
               Login Admin
             </Link>
           </div>
+          <p>Dibangun untuk Program Kerja KKM 98 Universitas Bina Bangsa 2026</p>
         </Container>
       </div>
     </footer>
