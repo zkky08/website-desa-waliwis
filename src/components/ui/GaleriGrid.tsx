@@ -53,15 +53,15 @@ export default function GaleriGrid({ items }: { items: FotoGaleri[] }) {
                 // eslint-disable-next-line @next/next/no-img-element
                 <img src={foto.gambarUrl} alt="" className="absolute inset-0 h-full w-full object-cover" />
               )}
-              <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/20" />
+              <div className="absolute inset-0 bg-gradient-to-t from-primary-950/85 via-primary-950/15 to-transparent transition-opacity duration-300 group-hover:from-primary-950/90" />
               <div className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-white/15 text-white opacity-0 backdrop-blur transition-opacity duration-300 group-hover:opacity-100">
                 <ImageIcon className="h-4 w-4" />
               </div>
               <div className="relative">
-                <p className="text-xs font-semibold uppercase tracking-wider text-white/70">
+                <p className="text-xs font-semibold uppercase tracking-wider text-primary-300">
                   {foto.kategori}
                 </p>
-                <p className="font-display mt-0.5 text-sm font-semibold leading-snug text-white">
+                <p className="font-display mt-0.5 text-sm font-semibold leading-snug text-primary-100">
                   {foto.judul}
                 </p>
               </div>
