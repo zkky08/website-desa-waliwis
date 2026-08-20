@@ -8,7 +8,7 @@ export default async function QuickStats() {
   const identitas = (await safe(() => getIdentitas(), null)) ?? DEFAULT_IDENTITAS;
 
   return (
-    <section className="-mt-6 pb-28 sm:-mt-10 sm:pb-32">
+    <section className="pt-10 pb-28 sm:pt-14 sm:pb-32">
       <Container>
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-4 sm:gap-6">
           <StatCard icon={Users} value={identitas.jumlahPenduduk} label="Jumlah Penduduk (Jiwa)" delay={0} />
